@@ -10,12 +10,13 @@ Focused on **network security**, **Linux systems**, and **cloud infrastructure**
 
 | Project | Focus | Highlights |
 |---|---|---|
+| [**IoT & MQTT Intrusion Detection Lab**](https://github.com/SimoLaasri/iot-mqtt-detection-lab) | IoT Security · NIDS & Monitoring | 3-VM MQTT lab with `iptables TEE` packet mirroring, custom Suricata 7 rules, Python 5s-window anomaly scoring, Prometheus/Loki/Grafana dashboards, MQTTS (TLS 1.3) + ACL hardening, and a CI-verified [offline PCAP check](https://github.com/SimoLaasri/iot-mqtt-detection-lab/tree/main/demo). |
 | [**Network Intrusion Detection Lab**](https://github.com/SimoLaasri/nids-snort-network-security) | Network Security · NIDS | Passive Snort 2.9 sensor, custom detection rules, Wireshark packet analysis, and a CI-verified [offline PCAP replay demo](https://github.com/SimoLaasri/nids-snort-network-security/tree/main/demo) comparing malicious vs. benign traffic. |
 | [**OpenStack Private Cloud Lab**](https://github.com/SimoLaasri/openstack-private-cloud-lab) | Private Cloud · IaaS | ADD internship lab deploying OpenStack via DevStack with Neutron networking, routers, security groups, image management, and instance lifecycle operations. |
 | [**ESXi to KubeVirt Migration Lab**](https://github.com/SimoLaasri/esxi-kubevirt-migration-lab) | Kubernetes · Virtualization | Kubernetes (`kubeadm` + `containerd`) and KubeVirt setup, VMware ESXi disk import preparation, and guest boot validation checks under constrained lab resources. |
 | [**Distributed Room Reservation System**](https://github.com/SimoLaasri/ReservationSalle) | Distributed Systems · Java | Supporting coursework implementing REST, SOAP, Java RMI, TCP notifications, Swing UI, and MySQL persistence with automated Maven CI builds. |
 
-> The three security and cloud labs include English documentation, architecture diagrams, and French academic reports.
+> The four security and cloud labs include English documentation, architecture diagrams, scope and limitation notes, and French academic reports.
 
 ---
 
@@ -23,9 +24,10 @@ Focused on **network security**, **Linux systems**, and **cloud infrastructure**
 
 | Domain | Technologies |
 |---|---|
-| **Security & Networking** | Snort, Wireshark, Nmap, TCP/IP, Linux Network Configuration |
-| **Cloud & Virtualization** | OpenStack (DevStack, Neutron), Kubernetes, KubeVirt, containerd, VMware ESXi / Workstation |
-| **Development & Tooling** | Java, Bash, SQL (MySQL), Git, GitHub Actions |
+| **Security & Networking** | Suricata, Snort, Wireshark, Nmap, MQTTS / TLS 1.3 (OpenSSL), Linux Networking (`ip netns`, `iptables`, `tc netem`) |
+| **Monitoring & Detection** | Prometheus, Grafana, Loki, Promtail, Python (`Scapy`, `scikit-learn`) |
+| **Cloud & Virtualization** | OpenStack (DevStack, Neutron), Kubernetes (`kubeadm`, `containerd`, KubeVirt), Docker Compose, VMware ESXi / Workstation |
+| **Development & Tooling** | Python, Bash, Java, SQL (MySQL), Git, GitHub Actions |
 
 ---
 

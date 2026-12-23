@@ -1,8 +1,10 @@
-# Mohammed Laasri
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Mohammed Laasri — 5th-Year Cybersecurity & Cloud Computing (ISMAGI)" src="assets/header-dark.svg" width="100%">
+</picture>
 
-**5th-Year Cybersecurity & Cloud Computing Student** · ISMAGI · Rabat, Morocco
-
-Focused on **network security**, **Linux systems**, and **cloud infrastructure** — preparing for a **6-month PFE internship** in Cloud Security, DevSecOps, or Security Engineering.
+Focused on **Cloud Security**, **DevSecOps**, and **Security Engineering** — preparing for a **6-month PFE internship** · [**LinkedIn**](https://www.linkedin.com/in/mohammed-laasri-714336224/)
 
 ---
 
